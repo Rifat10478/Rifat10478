@@ -231,32 +231,31 @@ A local business directory platform for discovering businesses and managing busi
     alt="Rifat's GitHub Achievements"
   />
 </p>
+
+
 ---
 
 <!-- MARIO ARCADE -->
 
-## 🎮 RIFAT'S PIXEL ARCADE
+💻 BEHIND THE CODE — BUILDING THE FUTURE
 
 <div align="center">
+  ENGINEERING DIGITAL EXPERIENCES
 
-### 🍄 WELCOME TO THE DEVELOPER ARCADE!
+FULL-STACK DEVELOPER | PROBLEM SOLVER | LIFELONG LEARNER
 
-<img src="assets/mario-coin.gif" width="500" alt="Mario jumping and collecting coins"/>
+<img src="https://raw.githubusercontent.com/Rifat10478/Rifat10478/main/assets/full-stack-developer-workspace.gif" width="420" alt="Pixel-art developer collecting golden coins" />
 
-### 🪙 COLLECT COINS. DEFEAT BUGS. LEVEL UP!
+Turning Ideas Into Powerful Digital Experiences
 
-<table>
-<tr>
-<td align="center">⭐<br/>WRITE CODE</td>
-<td align="center">🪙<br/>COLLECT IDEAS</td>
-<td align="center">🍄<br/>GAIN EXPERIENCE</td>
-<td align="center">🚀<br/>BUILD PROJECTS</td>
-</tr>
-</table>
+I enjoy designing, developing, and deploying full-stack applications — from intuitive user interfaces to scalable backend systems.
 
-**GAME OVER? NEVER. EVERY BUG IS ANOTHER BOSS BATTLE!**
+<table>   <tr>     <td align="center">🎨<br/><b>FRONTEND</b><br/>Responsive Interfaces</td>     <td align="center">⚙️<br/><b>BACKEND</b><br/>APIs & Business Logic</td>     <td align="center">🗄️<br/><b>DATABASE</b><br/>Data & Architecture</td>     <td align="center">🚀<br/><b>DEPLOYMENT</b><br/>Build & Ship</td>   </tr> </table>
+
+BUILD WITH PURPOSE. WRITE CLEAN CODE. NEVER STOP LEARNING.
 
 </div>
+
 
 ---
 
